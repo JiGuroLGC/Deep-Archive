@@ -1,0 +1,7 @@
+com.jiguro.deeparchive.crackme.app-pngs-0 C:\Users\Administrator\Desktop\Code\Crackme\app\build\generated\res\pngs\release
+com.jiguro.deeparchive.crackme.app-resValues-1 C:\Users\Administrator\Desktop\Code\Crackme\app\build\generated\res\resValues\release
+com.jiguro.deeparchive.crackme.app-packageReleaseResources-2 C:\Users\Administrator\Desktop\Code\Crackme\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.jiguro.deeparchive.crackme.app-packageReleaseResources-3 C:\Users\Administrator\Desktop\Code\Crackme\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.jiguro.deeparchive.crackme.app-merged_res-4 C:\Users\Administrator\Desktop\Code\Crackme\app\build\intermediates\merged_res\release
+com.jiguro.deeparchive.crackme.app-main-5 C:\Users\Administrator\Desktop\Code\Crackme\app\src\main\res
+com.jiguro.deeparchive.crackme.app-release-6 C:\Users\Administrator\Desktop\Code\Crackme\app\src\release\res

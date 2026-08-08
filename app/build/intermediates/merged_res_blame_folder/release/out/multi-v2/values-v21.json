@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.jiguro.deeparchive.crackme.app-mergeReleaseResources-2:/values-v21/values-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Administrator\\Desktop\\Code\\Crackme\\app\\src\\main\\res\\values-v21\\styles.xml",
+                    "from": {
+                        "startLines": "3,7",
+                        "startColumns": "4,4",
+                        "startOffsets": "101,247",
+                        "endLines": "4,9",
+                        "endColumns": "12,12",
+                        "endOffsets": "188,389"
+                    },
+                    "to": {
+                        "startLines": "2,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,147",
+                        "endLines": "3,6",
+                        "endColumns": "12,12",
+                        "endOffsets": "142,289"
+                    }
+                }
+            ]
+        }
+    ]
+}

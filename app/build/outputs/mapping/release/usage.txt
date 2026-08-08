@@ -1,0 +1,121 @@
+com.jiguro.deeparchive.crackme.MainActivity$43
+com.jiguro.deeparchive.crackme.MainActivity:
+    private static final int PERMISSION_REQUEST_CODE
+    private static final int VERIFY_FAIL
+    private static final int VERIFY_FAKE_FLAG
+    private static final int VERIFY_REAL_FLAG
+    private void clearTypeQueue()
+    private void typeLine(java.lang.String)
+com.jiguro.deeparchive.crackme.R$drawable
+com.jiguro.deeparchive.crackme.R$layout
+com.jiguro.deeparchive.crackme.R$mipmap
+com.jiguro.deeparchive.crackme.R$raw:
+    private void <init>()
+com.jiguro.deeparchive.crackme.R$string
+com.jiguro.deeparchive.crackme.R$style:
+    public static int AppTheme_Splash
+    private void <init>()
+com.jiguro.deeparchive.crackme.R
+com.jiguro.deeparchive.crackme.MainActivity$11$1
+com.jiguro.deeparchive.crackme.MainActivity$11
+com.jiguro.deeparchive.crackme.MainActivity$12$2
+com.jiguro.deeparchive.crackme.MainActivity$12:
+    private static void $r8$constructor$com$jiguro$deeparchive$crackme$MainActivity$37()
+com.jiguro.deeparchive.crackme.MainActivity$14$1
+com.jiguro.deeparchive.crackme.MainActivity$14:
+    private static void $r8$constructor$com$jiguro$deeparchive$crackme$MainActivity$14()
+    private static void $r8$constructor$com$jiguro$deeparchive$crackme$MainActivity$29()
+com.jiguro.deeparchive.crackme.MainActivity$16
+com.jiguro.deeparchive.crackme.MainActivity$20
+com.jiguro.deeparchive.crackme.MainActivity$21:
+    public final synthetic com.jiguro.deeparchive.crackme.MainActivity this$0
+com.jiguro.deeparchive.crackme.MainActivity$22$1$1$1
+com.jiguro.deeparchive.crackme.MainActivity$22$1$1
+com.jiguro.deeparchive.crackme.MainActivity$22$1
+com.jiguro.deeparchive.crackme.MainActivity$23:
+    public final synthetic com.jiguro.deeparchive.crackme.MainActivity this$0
+com.jiguro.deeparchive.crackme.MainActivity$24
+com.jiguro.deeparchive.crackme.MainActivity$25
+com.jiguro.deeparchive.crackme.MainActivity$26$1
+com.jiguro.deeparchive.crackme.MainActivity$26
+com.jiguro.deeparchive.crackme.MainActivity$28
+com.jiguro.deeparchive.crackme.MainActivity$29$1
+com.jiguro.deeparchive.crackme.MainActivity$29
+com.jiguro.deeparchive.crackme.MainActivity$2
+com.jiguro.deeparchive.crackme.MainActivity$31$1
+com.jiguro.deeparchive.crackme.MainActivity$31$2$1
+com.jiguro.deeparchive.crackme.MainActivity$31$2
+com.jiguro.deeparchive.crackme.MainActivity$33$1
+com.jiguro.deeparchive.crackme.MainActivity$33$2$1
+com.jiguro.deeparchive.crackme.MainActivity$33$2
+com.jiguro.deeparchive.crackme.MainActivity$34$1$1
+com.jiguro.deeparchive.crackme.MainActivity$34$1
+com.jiguro.deeparchive.crackme.MainActivity$36$1
+com.jiguro.deeparchive.crackme.MainActivity$37$1
+com.jiguro.deeparchive.crackme.MainActivity$37
+com.jiguro.deeparchive.crackme.MainActivity$38
+com.jiguro.deeparchive.crackme.MainActivity$39
+com.jiguro.deeparchive.crackme.MainActivity$3
+com.jiguro.deeparchive.crackme.MainActivity$41
+com.jiguro.deeparchive.crackme.MainActivity$42
+com.jiguro.deeparchive.crackme.MainActivity$44
+com.jiguro.deeparchive.crackme.MainActivity$4
+com.jiguro.deeparchive.crackme.MainActivity$5
+com.jiguro.deeparchive.crackme.MainActivity$6
+com.jiguro.deeparchive.crackme.MainActivity$7
+com.jiguro.deeparchive.crackme.MainActivity$8
+com.jiguro.deeparchive.crackme.MainActivity:
+    public boolean fakeFlagMode
+    public static synthetic bridge android.media.MediaPlayer -$$Nest$fgetbgmPlayer()
+    public static synthetic bridge boolean -$$Nest$fgetcursorVisible()
+    public static synthetic bridge boolean -$$Nest$fgetentranceAnimationComplete()
+    public static synthetic bridge android.widget.EditText -$$Nest$fgetflagInput()
+    public static synthetic bridge android.os.Handler -$$Nest$fgethandler()
+    public static synthetic bridge java.util.Random -$$Nest$fgetrandom()
+    public static synthetic bridge android.widget.TextView -$$Nest$fgetresultText()
+    public static synthetic bridge android.media.SoundPool -$$Nest$fgetsoundPool()
+    public static synthetic bridge android.widget.Button -$$Nest$fgetverifyBtn()
+    public static synthetic bridge void -$$Nest$fputisVerifying()
+    public static synthetic bridge void -$$Nest$mappendTerminalLine()
+    public static synthetic bridge void -$$Nest$mglitchAnimation()
+    public static synthetic bridge void -$$Nest$mhapticSuccess()
+    public static synthetic bridge void -$$Nest$mscrollToBottom()
+    public static synthetic bridge void -$$Nest$mstartCursorBlink()
+    public static synthetic bridge int -$$Nest$sfgetCOLOR_SUCCESS()
+    public static boolean checkStoragePermission()
+    public static void handleFakeFlagSuccess()
+    public static void hapticError()
+    public static void hideAllUI()
+    public static void initSound()
+    public static void shakeAnimation()
+    public final void showCustomToast(java.lang.String)
+    public static void showDisclaimer()
+    public static void showEncryptedImage()
+    public static void showFinalButtons()
+    public static void showFinalWelcome()
+    public static void showHelpDialog()
+    public static void showResult()
+    public static void showStoryEndingDialog()
+    public static void showTransitionTerminal()
+    public static void startBlackWhiteLineEffect()
+    public static void startBootSequence()
+    public static void startBreathingEffect()
+    public static void startCRTAnimation()
+    public static void startFakeTerminalSequence()
+    public static void startFlashSequence()
+    public static void startImageBreathing()
+    public static void startImageGlitchReveal()
+    public static void startIntenseCRTShake()
+    public final void startMusic()
+    public static void startSystemCrash()
+    public static void startTerminalSequence()
+    public static void startTransitionGlitchEffect()
+    public static void startTransitionTyping()
+    public static void successAnimation()
+    public static void terminalPrint()
+    public static void typeLineSerial()
+    public final void updateCursor()
+    public static void updateInputBorder()
+    public final void updateStatusIndicator(boolean)
+com.jiguro.deeparchive.crackme.R$raw
+com.jiguro.deeparchive.crackme.R$style

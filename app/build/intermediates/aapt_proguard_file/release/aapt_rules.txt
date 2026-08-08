@@ -1,0 +1,1 @@
+-keep class com.jiguro.deeparchive.crackme.MainActivity { <init>(); }

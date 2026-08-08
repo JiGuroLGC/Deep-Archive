@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 运行时实际使用的主题：深色 + 无 ActionBar -->
+    <style name="AppTheme" parent="@android:style/Theme.Holo.NoActionBar">
+    </style>
+
+    <!-- 冷启动预置主题：用于冷启动窗口，深色 + 无 ActionBar + 纯黑背景 -->
+    <style name="AppTheme.Splash" parent="AppTheme">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+</resources>

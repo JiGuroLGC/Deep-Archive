@@ -1,0 +1,12 @@
+com.jiguro.deeparchive.crackme.MainActivity
+com.jiguro.deeparchive.crackme.MainActivity: MainActivity()
+com.jiguro.deeparchive.crackme.MainActivity: int sub_968096(java.lang.String)
+com.jiguro.deeparchive.crackme.MainActivity: boolean sub_321644(java.lang.String)
+com.jiguro.deeparchive.crackme.MainActivity: java.lang.String sub_132918()
+com.jiguro.deeparchive.crackme.MainActivity: java.lang.String[] sub_400996(java.lang.String)
+com.jiguro.deeparchive.crackme.MainActivity: java.lang.String[] sub_460339(java.lang.String)
+com.jiguro.deeparchive.crackme.MainActivity: java.lang.String sub_393618()
+com.jiguro.deeparchive.crackme.MainActivity: java.lang.String sub_730699(java.lang.String)
+com.jiguro.deeparchive.crackme.MainActivity: java.lang.String sub_168217(java.lang.String)
+com.jiguro.deeparchive.crackme.MainActivity: byte[] sub_979970(byte[],java.lang.String)
+com.jiguro.deeparchive.crackme.MainActivity: java.lang.String[] sub_117258(java.lang.String)

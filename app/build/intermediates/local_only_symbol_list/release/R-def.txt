@@ -1,0 +1,15 @@
+R_DEF: Internal format may change without notice
+local
+drawable splash_background
+layout main
+mipmap ic_launcher
+mipmap ic_launcher_round
+raw bgm_ambient
+raw error_buzzer
+raw rundll32
+raw self_destruct_alarm
+raw success_beep
+raw typing_click
+string app_name
+style AppTheme
+style AppTheme.Splash

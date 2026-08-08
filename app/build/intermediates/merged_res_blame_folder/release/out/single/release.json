@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/raw_typing_click.mp3.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/raw/typing_click.mp3"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-ldpi_ic_launcher.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-ldpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/layout_main.xml.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/layout/main.xml"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/raw_error_buzzer.mp3.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/raw/error_buzzer.mp3"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/raw_rundll32.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/raw/rundll32"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/raw_self_destruct_alarm.mp3.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/raw/self_destruct_alarm.mp3"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-ldpi_ic_launcher_round.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-ldpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/drawable_splash_background.xml.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/drawable/splash_background.xml"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/raw_success_beep.mp3.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/raw/success_beep.mp3"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/raw_bgm_ambient.mp3.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/raw/bgm_ambient.mp3"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jiguro.deeparchive.crackme.app-merged_res-4:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.jiguro.deeparchive.crackme.app-main-5:/mipmap-mdpi/ic_launcher.png"
+    }
+]

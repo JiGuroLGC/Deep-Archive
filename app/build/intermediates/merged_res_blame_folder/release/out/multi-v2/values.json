@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.jiguro.deeparchive.crackme.app-mergeReleaseResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Administrator\\Desktop\\Code\\Crackme\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "3,7",
+                        "startColumns": "4,4",
+                        "startOffsets": "96,238",
+                        "endLines": "4,9",
+                        "endColumns": "12,12",
+                        "endOffsets": "179,380"
+                    },
+                    "to": {
+                        "startLines": "3,5",
+                        "startColumns": "4,4",
+                        "startOffsets": "114,202",
+                        "endLines": "4,7",
+                        "endColumns": "12,12",
+                        "endOffsets": "197,344"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Administrator\\Desktop\\Code\\Crackme\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "56",
+                        "endColumns": "58",
+                        "endOffsets": "110"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "58",
+                        "endOffsets": "109"
+                    }
+                }
+            ]
+        }
+    ]
+}
